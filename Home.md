@@ -7,6 +7,8 @@ The main principle behind this mod is that no item moves unless it is requested 
 
 The mod also provides upgradable mass-storage, an Access Point for central access to all storage, and a Wireless Access Pad to remotely access and Access Point.
 
+# This guide is not updated for Logistica 2.0. For machine documentation for 2.0 refer to the in-game guidebook, recipe in 2.0 is same as below.
+
 # In-Game Guidebook
 
 An in-game guidebook is available that contains much of the same information as this wiki.
