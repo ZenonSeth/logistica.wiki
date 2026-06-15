@@ -1,7 +1,10 @@
 # Logistica
 Logistica is an item transport, distribution, and storage mod for Minetest. It is available for download [here](https://content.minetest.net/packages/ZenonSeth/logistica/).
 
+
 ![logo_1](https://github.com/ZenonSeth/logistica/assets/118483769/888d1024-b253-47d3-8f5a-3082bc75257c)
+
+You can check out the New 2.0 features here: https://www.youtube.com/watch?v=dqmxGmnlsRQ
 
 The main principle behind this mod is that no item moves unless it is requested somewhere.
 
